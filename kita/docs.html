@@ -1,0 +1,129 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>kita's docs</title>
+    <link rel="stylesheet" href="/assets/kita/page.css" />
+    <link rel="icon" type="image/png" href="/assets/kita/kitasymbol.png">
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="mobile-menu" id="menubtn" aria-label="Toggle navigation">☰</button>
+      <a class="brand" id="brand" href="#overview" aria-label="Go to overview">
+        <img class="brand-mark" src="https://8967.vercel.app/assets/kita/kitaicon.gif" alt="">
+        <span>kita's documentation</span>
+      </a>
+      <div class="top-spacer"></div>
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="search" type="search" placeholder="Search…" aria-label="Search documentation">
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="sidebar">
+        <div class="side-label">Sections</div>
+        <nav class="nav-group" id="navigation">
+          <a class="nav-link active" href="#overview">
+            <span class="nav-dot"></span>Overview </a>
+          <a class="nav-link" href="#misc">
+            <span class="nav-dot"></span>Miscellaneous </a>
+          <a class="nav-link" href="#aimbot">
+            <span class="nav-dot"></span>Aimbot </a>
+          <a class="nav-link" href="#visuals">
+            <span class="nav-dot"></span>Visuals </a>
+          <a class="nav-link" href="#player">
+            <span class="nav-dot"></span>Player </a>
+          <a class="nav-link" href="#exploits">
+            <span class="nav-dot"></span>Exploits </a>
+          <a class="nav-link" href="#games">
+            <span class="nav-dot"></span>Game-specific </a>
+          <a class="nav-link" href="#colors">
+            <span class="nav-dot"></span>Color reference </a>
+          <a class="nav-link" href="#defaultfiles">
+            <span class="nav-dot"></span>Default files </a>
+        </nav>
+      </aside>
+      <main class="main">
+        <div class="content" id="doccontent">
+          <section class="doc-section" id="overview" data-search="overview introduction configuration settings reference">
+            <h1>kita's documentation</h1>
+            <p class="lead">Semi useful documentation about kita, based off version 1.094C -> 12/6/2026.</p>
+            <p> These are the only official links associated with kita; <a href="https://8967.vercel.app/kita" target="_blank" rel="noopener noreferrer">Main page</a>, <a href="https://www.youtube.com/@best-skid" target="_blank" rel="noopener noreferrer">Youtube</a>, <a href="https://trello.com/b/8auRRDpM/kita" target="_blank" rel="noopener noreferrer">Trello</a> and <a href="https://etherscan.io/address/0x1b81c5783743c204aBA2EB7f1fbA9964c40492a8" target="_blank" rel="noopener noreferrer">Donations for development</a>. Anything else is probably not related to kita or the development at all. <span id="featurecount"></span>
+            </p>
+            <div class="jsonstatus" id="jsonstatus"></div>
+          </section>
+          <section class="doc-section" id="misc" data-json-section="misc" data-search="misc">
+            <div class="eyebrow">1. Miscellaneous</div>
+            <div class="jsonloading">Loading…</div>
+          </section>
+          <section class="doc-section" id="aimbot" data-json-section="aimbot" data-search="aimbot">
+            <div class="eyebrow">2. Aimbot</div>
+            <div class="jsonloading">Loading…</div>
+          </section>
+          <section class="doc-section" id="visuals" data-json-section="visuals" data-search="visuals">
+            <div class="eyebrow">3. Visuals</div>
+            <div class="jsonloading">Loading…</div>
+          </section>
+          <section class="doc-section" id="player" data-json-section="player" data-search="player">
+            <div class="eyebrow">4. Player</div>
+            <div class="jsonloading">Loading…</div>
+          </section>
+          <section class="doc-section" id="exploits" data-json-section="exploits" data-search="exploits">
+            <div class="eyebrow">5. Exploits</div>
+            <div class="jsonloading">Loading…</div>
+          </section>
+          <section class="doc-section" id="games" data-json-section="games" data-search="games">
+            <div class="eyebrow">6. Game-specific</div>
+            <div class="jsonloading">Loading…</div>
+          </section>
+          <section class="doc-section" id="colors" data-search="colors rgba red green blue alpha">
+            <h2>Color reference</h2>
+            <p class="section-desc">All four-element color arrays use RGBA ordering.</p>
+            <pre>float color[4] = { red, green, blue, alpha };</pre>
+            <table>
+              <tr>
+                <th>Channel</th>
+                <th>Meaning</th>
+                <th>Typical range</th>
+              </tr>
+              <tr>
+                <td>R</td>
+                <td>Red</td>
+                <td>0.0–1.0</td>
+              </tr>
+              <tr>
+                <td>G</td>
+                <td>Green</td>
+                <td>0.0–1.0</td>
+              </tr>
+              <tr>
+                <td>B</td>
+                <td>Blue</td>
+                <td>0.0–1.0</td>
+              </tr>
+              <tr>
+                <td>A</td>
+                <td>Alpha</td>
+                <td>0.0–1.0</td>
+              </tr>
+            </table>
+          </section>
+          <section class="doc-section" id="defaultfiles" data-search="default files storage downloads directories">
+            <h2>Default files</h2>
+            <p class="section-desc"> Kita automatically downloads and stores default files in your <code>%LOCALAPPDATA%/kita</code> directory. </p>
+            <h3>Downloading process</h3>
+            <p> When Kita starts up, it first verifies that all required folders are created, after which it creates default config files and requests the file definition list from its <a href="https://github.com/pvhak/storage" target="_blank" rel="noopener noreferrer">GitHub storage repository</a>. This definition list is stored in <code>data.json</code>. It contains information about the available default assets. </p>
+            <h3>Existing files and updates</h3>
+            <p> Kita checks whether a file already exists before downloading it. If the file is already present, the normal download process skips it, there is one exception for text files. When a text file is encountered through the github download routine, Kita compares its local contents with the latest remote version. If the contents differ, the local file is replaced with the updated version. </p>
+            <p> Other existing files, such as images and sounds, are left untouched by this process. This means they are not automatically replaced when a newer version becomes available online. </p>
+            <h3>Local file access</h3>
+            <p> Additionally, the downloaded <code>.txt</code> files can contain documentation and explanations about how different parts of the system work and how to add custom assets locally. </p>
+          </section>
+          <div class="empty" id="empty">No matching sections or settings found.</div>
+        </div>
+      </main>
+    </div>
+    <script defer src="/assets/kita/docs.js"></script>
+  </body>
+</html>
